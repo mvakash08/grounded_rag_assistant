@@ -1,5 +1,7 @@
 # Repo Investigator (Cross-File Repository Investigator)
 
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB Atlas](https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-6D28D9?style=flat-square)
+
 A RAG application for hackathon **Track 2: RAG Engine**. Paste a public GitHub repository URL, ask a question about its code, and get an answer grounded in code retrieved from **multiple files**, with numbered citations that open the exact lines. If the repository has no evidence, the app says so instead of guessing.
 
 ## How it works (RAG pipeline)
